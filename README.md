@@ -1,46 +1,34 @@
-# Hi, I'm Ishwarya 👋
+# Hi, I'm Ishwarya R! 👋
 
-🎓 AI & Data Science Student - Final year 
-💡 Interested in Machine Learning & Real-world Problem Solving
-Eagerly waiting for the opportunity to apply my skills in organization .
+🎓 B.Tech Artificial Intelligence and Data Science Student at Adhiyamaan College of Engineering, Hosur.
 
----
+🤖 Passionate about Artificial Intelligence, Machine Learning, and Generative AI.
 
-## 🚀 Skills
+🌱 Currently exploring Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Agents.
 
-* Python
-* Machine Learning
-* DSA
-* java
-* Cloid Computing (AWS)
-* Full Stack
-* AI Agents
-* RAG
----
+💻 Interested in building purposeful AI applications that solve real-world challenges.
 
-## 🌿 Projects
+## 🛠️ Technical Skills
 
-* KNOWSPHERE - AI
-* Automatic Visitor Counter 
-* AI-Based Quality Control System
-* Pland Disease Detection 
-* Mini - Sentiment Analysis
-* Fake News Detection 
+- **Programming:** Python, Java, SQL
+- **Machine Learning:** Scikit-learn, Pandas, NumPy
+- **Generative AI:** LLMs, RAG, Gemini API
+- **AI Development:** FastAPI, ChromaDB, React.js
+- **Tools:** Git, GitHub, Google Colab
 
----
+## 🚀 Projects
 
-## 📈 Currently Learning
+### KnowSphere AI – AI-Powered Document Assistant
+An AI document assistant that uses RAG, ChromaDB, and Gemini API to answer questions from uploaded documents.
 
-Generative AI 
-AI Agents
-LLMS and RAG
+[View Repository](https://github.com/Ishwarya2244/KnowSphere-AI)
 
----
+### Plant Disease Detection using AI
+An image-based Machine Learning project focused on identifying plant diseases from leaf images.
 
-## 📫 Contact
+[View Repository](https://github.com/Ishwarya2244/Plant_Disease_Detection-Project)
 
-* Email:moriyaishu2244@gmail.com
+## 📫 Connect With Me
 
----
-
-✨ Improving every day through learning ,  coding & projects
+- [LinkedIn](https://www.linkedin.com/in/moriya-ishwarya/)
+- [GitHub](https://github.com/Ishwarya2244)
